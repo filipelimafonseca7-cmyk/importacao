@@ -1,29 +1,3 @@
-# Importação na Prática
-
-Ferramenta da Comercial Pant LTDA para extrair da apostila em PDF uma versão em Markdown editável para revisão do conteúdo.
-
-## Instalação
-
-Use Python 3.12. Crie e ative um ambiente virtual.
-
-```bash
-python -m venv .venv
-```
-
-No Windows PowerShell, execute `.\.venv\Scripts\Activate.ps1`. No Linux ou macOS, execute `source .venv/bin/activate`.
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-No Linux com CPU, se você usa uv, pode instalar as dependências com `uv pip install --torch-backend cpu -r requirements.txt` no lugar do comando pip.
-
-## Converter a apostila
-
-```bash
-python converter.py "Importacao_na_Pratica_Curso.pdf"
-```
-
-O resultado fica em `resultado/Importacao_na_Pratica_Curso.md`. Use `--saida` para escolher outro destino. Para PDFs com texto selecionável, acrescente `--sem-ocr` para converter sem reconhecimento de texto em imagens.
-
-Na primeira conversão, tenha conexão para baixar os modelos. Revise a ordem dos blocos, os textos, as tabelas e as referências a imagens antes de reaproveitar o Markdown. A conversão extrai conteúdo para edição. A diagramação comercial e o leitor interativo são etapas próprias.
+# Comercial Pant — integração inicial
+Node.js 20+. Execute `node server.mjs` e abra http://localhost:3000. Não abra o HTML diretamente para usar o backend.
+Classif: consulta pública com cache. TF Fiscal: configure no servidor TF_TOKEN_SP, TF_TOKEN_PA etc., exclusivamente para empresas reais cadastradas na respectiva UF. Não publique tokens. A UF do desembaraço não altera a UF fiscal do token. A resposta tributária é exibida em JSON para validação; o preenchimento automático das alíquotas ainda não está implementado. A API TTCE não está implementada. Não houve teste online com credenciais reais. Antes de publicar, implementar autenticação, limites de acesso, validação do cadastro fiscal, mapeamento da resposta e testes tributários. Não é um simulador fiscal pronto para comercialização.
